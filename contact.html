@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Smart Task Organizer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-[Poppins] min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-white shadow p-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-700">Smart Task Organizer</h1>
+      <nav class="space-x-4">
+        <a href="index.html" class="text-gray-700 hover:text-blue-600 transition" target="_blank">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-blue-600 transition">About</a>
+        <a href="#" class="text-gray-700 hover:text-blue-600 transition">Features</a>
+        <a href="contact.html" class="text-gray-700 hover:text-blue-600 transition">Contact Us</a>
+        <a href="smart task organizer.html" class="text-gray-700 hover:text-blue-600 transition" target="_blank">Tasks</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="flex-grow flex items-center justify-center py-10 px-4">
+    <div class="bg-white rounded-2xl shadow-2xl p-8 md:p-12 max-w-4xl w-full">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Get in Touch</h2>
+      <p class="text-center text-gray-600 mb-8">
+        Have questions, suggestions, or feedback? Fill out the form below and we’ll get back to you as soon as possible.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Contact Info -->
+        <div class="space-y-6">
+          <div class="flex items-center space-x-4">
+            <div class="bg-blue-100 p-3 rounded-full">📧</div>
+            <div>
+              <h4 class="font-semibold text-gray-700">Email</h4>
+              <p class="text-gray-600">support@smarttasks.com</p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-4">
+            <div class="bg-green-100 p-3 rounded-full">📞</div>
+            <div>
+              <h4 class="font-semibold text-gray-700">Phone</h4>
+              <p class="text-gray-600">+123-456-7890</p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-4">
+            <div class="bg-purple-100 p-3 rounded-full">📍</div>
+            <div>
+              <h4 class="font-semibold text-gray-700">Location</h4>
+              <p class="text-gray-600">Expo Center, Karachi</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="contactForm" class="space-y-6">
+          <div>
+            <input id="name" type="text" placeholder="Your Name" required
+              class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-400" />
+            <p id="nameError" class="text-red-500 text-sm mt-1 hidden"></p>
+          </div>
+          <div>
+            <input id="email" type="email" placeholder="Your Email" required
+              class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-400" />
+            <p id="emailError" class="text-red-500 text-sm mt-1 hidden"></p>
+          </div>
+          <div>
+            <input id="subject" type="text" placeholder="Subject" required
+              class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-400" />
+            <p id="subjectError" class="text-red-500 text-sm mt-1 hidden"></p>
+          </div>
+          <div>
+            <textarea id="message" placeholder="Your Message" rows="4" required
+              class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-400"></textarea>
+            <p id="messageError" class="text-red-500 text-sm mt-1 hidden"></p>
+          </div>
+          <button type="submit"
+            class="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:opacity-90 text-white py-3 rounded-lg font-semibold transition">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+      <div>
+        <h2 class="text-2xl font-bold text-white mb-4">Smart Task Organizer</h2>
+        <p class="text-sm leading-relaxed">
+          Manage your tasks efficiently, stay organized, and boost productivity with our smart and intuitive task manager.
+        </p>
+      </div>
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:text-white transition" target="_blank">Home</a></li>
+          <li><a href="about.html" class="hover:text-white transition">About</a></li>
+          <li><a href="#" class="hover:text-white transition">Features</a></li>
+          <li><a href="contact.html" class="hover:text-white transition" target="_blank">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">Contact</h3>
+        <ul class="space-y-2 text-sm">
+          <li>📍 Expo Center, Karachi</li>
+          <li>📞 +123-456-7890</li>
+          <li>📧 support@smarttasks.com</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">Subscribe</h3>
+        <p class="text-sm mb-3">Get updates and productivity tips straight to your inbox.</p>
+        <form class="flex">
+          <input type="email" placeholder="Enter your email" class="w-full p-2 rounded-l-lg focus:outline-none text-black" />
+          <button type="submit" class="bg-blue-600 px-4 rounded-r-lg text-white hover:bg-blue-700 transition">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="border-t border-gray-700 mt-8 pt-6 text-center text-sm">
+      &copy; 2025 Smart Task Organizer. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Validation Script -->
+  <script>
+    const form = document.getElementById("contactForm");
+    const nameInput = document.getElementById("name");
+
+    // Prevent numbers & special characters in real-time
+    nameInput.addEventListener("input", function () {
+      this.value = this.value.replace(/[^A-Za-z\s]/g, "");
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      let valid = true;
+
+      // Name validation
+      const name = nameInput.value.trim();
+      const nameError = document.getElementById("nameError");
+      if (!/^[A-Za-z\s]+$/.test(name)) {
+        nameError.textContent = "Name should only contain letters and spaces.";
+        nameError.classList.remove("hidden");
+        valid = false;
+      } else {
+        nameError.classList.add("hidden");
+      }
+
+      // Email validation
+      const email = document.getElementById("email").value.trim();
+      const emailError = document.getElementById("emailError");
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        emailError.textContent = "Enter a valid email address.";
+        emailError.classList.remove("hidden");
+        valid = false;
+      } else {
+        emailError.classList.add("hidden");
+      }
+
+      // Subject validation
+      const subject = document.getElementById("subject").value.trim();
+      const subjectError = document.getElementById("subjectError");
+      if (subject.length < 3) {
+        subjectError.textContent = "Subject must be at least 3 characters.";
+        subjectError.classList.remove("hidden");
+        valid = false;
+      } else {
+        subjectError.classList.add("hidden");
+      }
+
+      // Message validation
+      const message = document.getElementById("message").value.trim();
+      const messageError = document.getElementById("messageError");
+      if (message.length < 10) {
+        messageError.textContent = "Message must be at least 10 characters.";
+        messageError.classList.remove("hidden");
+        valid = false;
+      } else {
+        messageError.classList.add("hidden");
+      }
+
+      if (valid) {
+        alert("Form submitted successfully!");
+        form.reset();
+      }
+    });
+  </script>
+</body>
+</html>

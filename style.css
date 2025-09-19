@@ -1,0 +1,73 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Glass Effect Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 14px;
+  /* padding: 2px; smaller padding */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+ 
+  max-height: 450px; /* adjust to your preferred height */
+  overflow-y: auto;  /*scroll if content exceeds height*/
+}
+
+
+
+/* Input Style */
+.input {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+}
+
+/* Primary Button */
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+/* Stats Number */
+.stat-number {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Scrollbar */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+/* Navigation */
+.nav-link {
+  color: #374151;
+  transition: color 0.2s;
+}
+.nav-link:hover {
+  color: #2563eb;
+}
+.nav-link.active {
+  color: #2563eb;
+  font-weight: 600;
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Task Organizer — Tasks</title>
+
+  <!-- Fonts & Tailwind -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-[Inter] bg-gradient-to-br from-[#eef2ff] via-[#f5f3ff] to-[#ecfeff] min-h-screen text-gray-800">
+
+  <!-- Header (home/about theme) -->
+  <header class="bg-white/80 backdrop-blur shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-700">Smart Task Organizer</h1>
+      <nav class="space-x-6">
+        <a href="index.html" class="nav-link" target="_blank">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="#" class="nav-link">Features</a>
+        <a href="contact.html" class="nav-link" target="_blank">Contact Us</a>
+        <a href="smart task organizer.html" class="nav-link" target="_blank">Tasks</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Intro -->
+  <section class="relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 pt-10 pb-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900">
+            Manage tasks with premium clarity ✨
+          </h2>
+          <p class="mt-2 text-gray-600 max-w-2xl">
+            Prioritize what matters, track deadlines, and stay focused — all in one beautiful place.
+          </p>
+        </div>
+        <div class="hidden md:block">
+          <div class="glow-pill">Secure • Fast • Offline-ready</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="max-w-7xl mx-auto px-6 mt-2">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="glass-card p-5">
+        <p class="text-sm text-gray-500">Total Tasks</p>
+        <p id="totalTasks" class="stat-number text-blue-600">0</p>
+      </div>
+      <div class="glass-card p-5">
+        <p class="text-sm text-gray-500">Completed</p>
+        <p id="completedTasks" class="stat-number text-emerald-600">0</p>
+      </div>
+      <div class="glass-card p-5">
+        <p class="text-sm text-gray-500">Pending</p>
+        <p id="pendingTasks" class="stat-number text-amber-600">0</p>
+      </div>
+      <div class="glass-card p-5">
+        <p class="text-sm text-gray-500">Overdue</p>
+        <p id="overdueTasks" class="stat-number text-rose-600">0</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Layout -->
+  <main class="max-w-7xl mx-auto px-6 mt-6 mb-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- Add Task Form -->
+      <section class="glass-card p-6">
+        <h3 class="text-xl font-semibold mb-4">Add New Task</h3>
+        <form id="taskForm" class="space-y-4">
+          <input id="taskTitle" type="text" placeholder="Task title…" class="input" required />
+          <textarea id="taskDescription" placeholder="Description (optional)…" maxlength="500" class="input h-28"></textarea>
+
+          <div class="flex flex-col sm:flex-row gap-4">
+            <select id="category" class="input">
+              <option disabled selected>Select category</option>
+              <option>Work</option>
+              <option>Study</option>
+              <option>Health</option>
+              <option>Personal</option>
+              <option>Event</option>
+            </select>
+
+            <select id="priority" class="input">
+              <option disabled selected>Select priority</option>
+              <option>High</option>
+              <option>Medium</option>
+              <option>Low</option>
+            </select>
+          </div>
+
+          <div class="flex gap-4">
+            <input id="dueDate" type="date" class="input" required />
+            <input id="dueTime" type="time" class="input" required />
+          </div>
+
+          <button type="submit" class="btn-primary w-full">Add Task</button>
+        </form>
+      </section>
+
+      <!-- Task List / Filters -->
+      <section class="glass-card p-6">
+        <div class="flex flex-wrap items-center gap-3 mb-4">
+          <select id="filterCategory" class="input !py-2 !h-10">
+            <option value="">All categories</option>
+            <option>Work</option>
+            <option>Study</option>
+            <option>Health</option>
+            <option>Personal</option>
+            <option>Event</option>
+          </select>
+
+          <select id="filterPriority" class="input !py-2 !h-10">
+            <option value="">All priorities</option>
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+          </select>
+        </div>
+
+        <ul id="taskList" class="space-y-4 h-[520px] overflow-y-scroll pr-1 custom-scroll">
+          <!-- Tasks render here -->
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer (home/about theme) -->
+  <footer>
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 px-6 py-10">
+      <div>
+        <h4 class="text-xl mb-3">Smart Task Organizer</h4>
+        <p class="text-sm leading-relaxed">
+          A clean way to plan your day. Prioritize, schedule, and execute—beautifully.
+        </p>
+      </div>
+      <div>
+        <h5 class="mb-3">Quick Links</h5>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="footer-link" target="_blank">Home</a></li>
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="#" class="footer-link">Features</a></li>
+          <li><a href="contact.html" class="footer-link" target="_blank">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="mb-3">Contact</h5>
+        <ul class="space-y-2 text-sm">
+          <li>📍 Expo Center, Karachi</li>
+          <li>📞 +123-456-7890</li>
+          <li>📧 support@smarttasks.com</li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="mb-3">Subscribe</h5>
+        <form class="flex">
+          <input type="email" placeholder="Enter your email" class="w-full p-2 rounded-l-lg focus:outline-none text-black" />
+          <button type="submit" class="bg-blue-600 px-4 rounded-r-lg text-white hover:bg-blue-700 transition">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="border-t border-gray-300 text-center text-sm py-4">
+      © 2025 Smart Task Organizer. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
